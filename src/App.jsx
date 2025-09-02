@@ -20,10 +20,10 @@ function App() {
     setTodos([...todos, todoObj])
   }
 
-  function updateTodo(id, completed) {
+  function updateTodo(id, completed, description) {
     const updatedTodo = todos.map((todo) => {
       if(todo.id === id) {
-        return {...todo, completed}
+        return {...todo, completed, description}
       }
       else {
         return todo
